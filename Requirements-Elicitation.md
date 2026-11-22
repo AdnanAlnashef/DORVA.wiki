@@ -18,9 +18,21 @@ Understanding the views of drivers and passengers, and gathering their expectati
 
 ### Passengers
 1. Allows tracking of available vehicles on the map
-2. Allows requesting or declining a seat reservation
+2. Seat reservation request
+3. Canceling a seat reservation
 
 ### Drivers
 1. Allows viewing of passengers currently on the line
 2. Organizing his turn among the other drivers
 3. Allows for the acceptance or rejection of seat reservation requests
+
+### Administrator System
+1. Allows the management of user accounts
+2. Allows management of transmission lines
+3. Allows vehicle management
+4. Secure data access
+
+### Line Manager
+1. Allows for the management of user accounts for a specific line.
+2. Enables the management of vehicles on a specific route
+3. Easy system usage
